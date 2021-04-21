@@ -5,10 +5,10 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| firstName          | string   | not null     |
-| lastName          | string   | not null     |
-| email       | string    | not null, unique |
-| username    | string    | not null, unique          |
+| firstName          | varchar(50)   | not null     |
+| lastName          | varchar(50)| not null     |
+| email       | varchar(75)| not null, unique |
+| username    | varchar(50)| not null, unique          |
 | hashedPassword    | string    | not null                  |
 | createdAt  | datetime  | not null                  |
 | updatedAt  | datetime  | not null                  |
@@ -23,11 +23,11 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
-| title     | string    | not null              |
+| title     | varchar(100) | not null              |
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
 
-* `userId` references `users` table
+* `userId` references `users` table (Many-to-one)
 
 ## `tasks`
 
@@ -45,9 +45,9 @@
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
-* `userId` references `users` table
-* `giveToUserId` references `users` table
-* `listId` references `lists` table
+* `userId` references `users` table (Many-to-one)
+* `giveToUserId` references `users` table (Many-to-one)
+* `listId` references `lists` table (Many-to-one)
 &nbsp;
 
 ## `notes`
@@ -61,5 +61,5 @@
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
-* `userId` references `users` table
-* `taskId` references `tasks` table
+* `userId` references `users` table (Many-to-one)
+* `taskId` references `tasks` table (Many-to-one)
