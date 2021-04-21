@@ -2,16 +2,10 @@
 This web app uses the following API routes to dynamically update the page, creating a single-page-app-like feel for the user.
 
 ### `/api/lists`
-- `POST /api/lists`
-- `PUT/PATCH /api/lists/:id`
-- `DELETE /api/lists/:id`
+- `POST/PUT/PATCH/DELETE /api/lists`
 
 ### `/api/tasks`
-- `POST /api/tasks`
-- `PUT/PATCH /api/tasks/:id`
-- `DELETE /api/tasks/:id`
+- `POST/PUT/PATCH/DELETE /api/tasks`
 
 ### `/api/notes`
-- `POST /api/notes`
-- `PUT/PATCH /api/notes/:id`
-- `DELETE /api/notes/:id`
+- `POST/PUT/PATCH/DELETE /api/notes`
