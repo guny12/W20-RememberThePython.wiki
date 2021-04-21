@@ -1,5 +1,5 @@
 # **Database Schema**
-
+[DrawSQL Diagram](https://drawsql.app/viridis/diagrams/member-berries#)
 ## `users`
 
 | column name | data type | details                   |
