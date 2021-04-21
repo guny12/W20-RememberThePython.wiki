@@ -41,12 +41,10 @@
 | startDate       | datetime    |               |
 | priority       | integer    |               |
 | dueDate       | datetime    |               |
-| giveToUserId       | integer    | foreign key               |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
 * `userId` references `users` table (Many-to-one)
-* `giveToUserId` references `users` table (Many-to-one)
 * `listId` references `lists` table (Many-to-one)
 &nbsp;
 
@@ -60,6 +58,18 @@
 | content    | text  | not null              |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
+
+* `userId` references `users` table (Many-to-one)
+* `taskId` references `tasks` table (Many-to-one)
+&nbsp;
+
+## `giveToUsers`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| userId        | integer   | not null, foreign key |
+| taskId    | integer   | not null, foreign key           |
 
 * `userId` references `users` table (Many-to-one)
 * `taskId` references `tasks` table (Many-to-one)
