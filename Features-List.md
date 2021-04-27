@@ -52,6 +52,6 @@
 - Code snippets to highlight the best code
 
 ## 8. Bonus Features
-- Autocomplete SmartAdd of Project/Task attributes
+- Autocomplete SmartAdd of List/Task attributes
 - SubTasks
 - Tagging users and assigning tasks
