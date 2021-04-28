@@ -1,5 +1,7 @@
 # Welcome to the MemberBerries wiki!
 
+https://memberberries.herokuapp.com/home
+
 
 ## [Database Schema](https://github.com/guny12/W20-RememberThePython/wiki/database-schema)
 Database schema detailing relationships
