@@ -14,8 +14,8 @@
 - b. be able to delete a task
 - c. be able to complete a task (log data on "completed Tasks", check boxes to interact with multiple tasks at once)
 - d. be able to mark a task as in progress
-- e. assign tasks to different users (via Tag, many to many)
-- f. edit a task (notes)
+- e. assign tasks to different users (BONUS via Tag, many to many)
+- f. edit a task 
 
 ## 4.Lists 
 - a. be able to create a List with Optional Attributes (Due Date, priority, Tag users)
