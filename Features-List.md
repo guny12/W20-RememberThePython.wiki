@@ -5,7 +5,7 @@
 - Users can't use certain features without logging in.
 - Logged in users are directed to their Lists.
 - Logged out users are directed to a sign up page.
-- Logged in users can delete their account and be redirected to log-in page.
+- Logged in users can delete their account and be redirected to landing page.
 
 ## 2. Hosting on Heroku
 
