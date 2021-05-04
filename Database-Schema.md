@@ -9,7 +9,7 @@
 | lastName          | varchar(50)| not null     |
 | email       | varchar(75)| not null, unique |
 | username    | varchar(50)| not null, unique          |
-| hashedPassword    | string    | not null                  |
+| hashedPassword    | text  | not null                  |
 | createdAt  | datetime  | not null                  |
 | updatedAt  | datetime  | not null                  |
 
