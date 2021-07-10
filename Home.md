@@ -1,6 +1,6 @@
 # Welcome to the MemberBerries wiki!
 
-https://member-berries.herokuapp.com/home
+https://memberberries.herokuapp.com/home
 
 
 ## [Database Schema](https://github.com/guny12/W20-RememberThePython/wiki/database-schema)
